@@ -15,7 +15,6 @@ Estudio 4º de Ingeniería Informática en la UCAM. Me interesan los datos, la I
 ![Java](https://img.shields.io/badge/Java-1D1D20?style=flat-square&logo=openjdk)
 ![Python](https://img.shields.io/badge/Python-1D1D20?style=flat-square&logo=python)
 ![C/C++](https://img.shields.io/badge/C%20·%20C++-1D1D20?style=flat-square&logo=cplusplus)
-![Kotlin](https://img.shields.io/badge/Kotlin-1D1D20?style=flat-square&logo=kotlin)
 ![SQL](https://img.shields.io/badge/SQL%20·%20PL%2FSQL-1D1D20?style=flat-square)
 ![Oracle](https://img.shields.io/badge/Oracle-1D1D20?style=flat-square&logo=oracle)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-1D1D20?style=flat-square&logo=postgresql)
