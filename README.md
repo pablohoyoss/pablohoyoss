@@ -54,8 +54,19 @@ Estudiante de **4.º de Ingeniería Informática** en la **Universidad Católica
 
 ## 🎓 Certificaciones
 
-- **Cisco CCNA:** Introduction to Networks · Switching, Routing and Wireless Essentials · Enterprise Networking, Security and Automation
-- **LPI Linux Essentials**
+**Oracle**
+- ☕ Oracle Certified Associate, Java SE 7 Programmer
+- 🗄️ Oracle Data Modeling and Relational Database Design
+- 🗄️ Conceptos fundamentales de PL/SQL
+- 🗄️ Conceptos fundamentales de SQL I
+
+**Cisco**
+- 🌐 CCNA: Introduction to Networks
+- 🌐 CCNA: Switching, Routing, and Wireless Essentials
+- 🌐 CCNA: Enterprise Networking, Security, and Automation
+
+**Linux Professional Institute (LPI)**
+- 🐧 Linux Essentials Professional Development Certificate
 
 ---
 
