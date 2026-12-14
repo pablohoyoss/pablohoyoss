@@ -9,7 +9,6 @@ Estudio 4º de Ingeniería Informática en la UCAM. Me interesan los datos, la I
 | **[ReservaSalud](https://github.com/pablohoyoss/reservasalud)** | API de citas médicas para clínicas, con avisos por SMS, pruebas y análisis de calidad. | Python · FastAPI · PostgreSQL · Docker |
 | **[Oracle Database Lab](https://github.com/pablohoyoss/oracle-database-lab)** | Administración de Oracle Database con scripts, runbooks y control de cambios en Git. | Oracle · PL/SQL · Shell |
 | **[ReportAudit Lab](https://github.com/pablohoyoss/reportaudit-lab)** | Servicio de reportes en PDF usado para practicar seguridad de la cadena de suministro (SAST, SCA, SBOM). | Python · Flask |
-| **[App Android](https://github.com/pablohoyoss/uni-dam-android)** | App con registro, login y perfil de usuario sobre Firebase. | Kotlin · Firebase |
 
 #### Stack
 
