@@ -1,14 +1,26 @@
-### Hola, soy Jose Pablo 👋
+### Hi, I'm Jose Pablo 👋
 
-Estudio 4º de Ingeniería Informática en la UCAM. Me interesan los datos, la IA y el desarrollo de software, y busco prácticas a partir de febrero de 2027.
+```python
+class JosePablo:
+    location   = "Murcia, Spain"
+    studying   = "Computer Engineering @ UCAM"
+    into       = ["data", "AI", "building software"]
+    off_screen = ["football ⚽", "music 🎧", "gaming 🎮", "travel 🌍"]
+```
 
-#### Proyectos destacados
+#### About me
 
-| Proyecto | Qué es | Stack |
+I'm a Computer Engineering student who likes turning data into something useful, and I'm especially curious about what AI can do with it. Most of what I build starts as a university project and ends up as an excuse to learn something new.
+
+When I'm not coding, you'll probably find me playing football, listening to music, gaming with friends or planning the next trip.
+
+#### Featured projects
+
+| Project | What it is | Stack |
 |---|---|---|
-| **[ReservaSalud](https://github.com/pablohoyoss/reservasalud)** | API de citas médicas para clínicas, con avisos por SMS, pruebas y análisis de calidad. | Python · FastAPI · PostgreSQL · Docker |
-| **[Oracle Database Lab](https://github.com/pablohoyoss/oracle-database-lab)** | Administración de Oracle Database con scripts, runbooks y control de cambios en Git. | Oracle · PL/SQL · Shell |
-| **[ReportAudit Lab](https://github.com/pablohoyoss/reportaudit-lab)** | Servicio de reportes en PDF usado para practicar seguridad de la cadena de suministro (SAST, SCA, SBOM). | Python · Flask |
+| **[ReservaSalud](https://github.com/pablohoyoss/reservasalud)** | Appointment API for medical clinics, with SMS notifications, tests and code quality analysis. | Python · FastAPI · PostgreSQL · Docker |
+| **[Oracle Database Lab](https://github.com/pablohoyoss/oracle-database-lab)** | Oracle Database administration with scripts, runbooks and change management in Git. | Oracle · PL/SQL · Shell |
+| **[ReportAudit Lab](https://github.com/pablohoyoss/reportaudit-lab)** | PDF reporting service used to practise software supply chain security (SAST, SCA, SBOM). | Python · Flask |
 
 #### Stack
 
@@ -22,6 +34,6 @@ Estudio 4º de Ingeniería Informática en la UCAM. Me interesan los datos, la I
 ![Linux](https://img.shields.io/badge/Linux-1D1D20?style=flat-square&logo=linux)
 ![Git](https://img.shields.io/badge/Git-1D1D20?style=flat-square&logo=git)
 
-#### Contacto
+#### Contact
 
 [LinkedIn](https://www.linkedin.com/in/jose-pablo-hoyos-del-rey/) · [pablohoyoss692004@gmail.com](mailto:pablohoyoss692004@gmail.com)
