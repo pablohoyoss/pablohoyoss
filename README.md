@@ -14,14 +14,6 @@ I'm a Computer Engineering student who likes turning data into something useful,
 
 When I'm not coding, you'll probably find me playing football, listening to music, gaming with friends or planning the next trip.
 
-#### Featured projects
-
-| Project | What it is | Stack |
-|---|---|---|
-| **[ReservaSalud](https://github.com/pablohoyoss/reservasalud)** | Appointment API for medical clinics, with SMS notifications, tests and code quality analysis. | Python · FastAPI · PostgreSQL · Docker |
-| **[Oracle Database Lab](https://github.com/pablohoyoss/oracle-database-lab)** | Oracle Database administration with scripts, runbooks and change management in Git. | Oracle · PL/SQL · Shell |
-| **[ReportAudit Lab](https://github.com/pablohoyoss/reportaudit-lab)** | PDF reporting service used to practise software supply chain security (SAST, SCA, SBOM). | Python · Flask |
-
 #### Stack
 
 ![Java](https://img.shields.io/badge/Java-1D1D20?style=flat-square&logo=openjdk)
